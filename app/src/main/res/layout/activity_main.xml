@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:background="#5F9EA0"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Numer -->
+    <TextView
+        android:text="Numer"
+        android:textColor="@android:color/white"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <EditText
+        android:id="@+id/etNumer"
+        android:hint="np. 000"
+        android:background="#F0FFFF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Imię -->
+    <TextView
+        android:text="Imię"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <EditText
+        android:id="@+id/etImie"
+        android:background="#F0FFFF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Nazwisko -->
+    <TextView
+        android:text="Nazwisko"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <EditText
+        android:id="@+id/etNazwisko"
+        android:background="#F0FFFF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Kolor oczu -->
+    <TextView
+        android:text="Kolor oczu"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <RadioGroup
+        android:id="@+id/rgKolorOczu"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@+id/rbNiebieskie"
+            android:checked="true"
+            android:text="niebieskie"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <RadioButton
+            android:id="@+id/rbZielone"
+            android:text="zielone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <RadioButton
+            android:id="@+id/rbPiwne"
+            android:text="piwne"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RadioGroup>
+
+    <!-- Zdjęcia -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/ivZdjecie"
+            android:layout_width="0dp"
+            android:layout_height="180dp"
+            android:layout_weight="1"
+            android:background="#F0FFFF"
+            android:scaleType="centerCrop"
+            tools:srcCompat="@tools:sample/avatars" />
+        <View
+            android:layout_width="8dp"
+            android:layout_height="match_parent" />
+
+        <ImageView
+            android:id="@+id/ivOdcisk"
+            android:layout_width="100dp"
+            android:layout_height="180dp"
+            android:background="#F0FFFF"
+            android:scaleType="centerCrop"
+            tools:srcCompat="@android:drawable/progress_indeterminate_horizontal" />
+    </LinearLayout>
+
+    <!-- Przycisk OK -->
+    <Button
+        android:id="@+id/btnOk"
+        android:text="OK"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
